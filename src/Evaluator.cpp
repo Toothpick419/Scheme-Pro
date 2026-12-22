@@ -65,3 +65,15 @@ namespace Evaluator {
         evaluation_not_implemented();
     }
 }
+
+namespace AST {
+    Evaluator::EvalResult LiteralNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+    Evaluator::EvalResult QuoteNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+    Evaluator::EvalResult VariableNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+    Evaluator::EvalResult IfNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+    Evaluator::EvalResult BeginNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+    Evaluator::EvalResult DefineNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+    Evaluator::EvalResult SetNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+    Evaluator::EvalResult LambdaNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+    Evaluator::EvalResult CallNode::eval(Frame::Env&, bool) const { evaluation_not_implemented(); }
+}
