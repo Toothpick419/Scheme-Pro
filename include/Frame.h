@@ -24,7 +24,8 @@ namespace Frame {
     };
 
     struct Env : std::enable_shared_from_this<Env> {
-        // TODO Evaluation: design the runtime environment's storage.
+        std::shared_ptr<Env> parent;
+        std::vector<Datum_Utility::Datum> values;
 
         explicit Env(std::shared_ptr<Env> = {});
         Datum_Utility::Datum get(int depth, int index) const;
